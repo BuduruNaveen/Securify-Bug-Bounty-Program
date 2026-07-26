@@ -4,7 +4,9 @@
 
 **Last Updated:** 26-07-2026
 
-NOTE: INDIAN RESEARCHERS ONLY WE MADE PAYMENTS ONLY VIA PHONEPE , GPAY , NAVI UPI , PayTM. 
+**We are actively working on conducting BUG BOUNTY PROGRAM STAY TURNED**
+
+**NOTE: INDIAN RESEARCHERS ONLY WE MADE PAYMENTS ONLY VIA PHONEPE , GPAY , NAVI UPI , PayTM.** 
 
 Welcome to the **Securify Bug Bounty Program**.
 
@@ -24,7 +26,7 @@ The following assets are eligible for testing unless otherwise noted.
 
 ### Mobile Applications
 
-* Android application: 
+* Android application: Announcing soon
 
 Only assets explicitly listed above are considered in scope.
 
